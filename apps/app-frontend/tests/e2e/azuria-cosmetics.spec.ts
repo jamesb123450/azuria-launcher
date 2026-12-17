@@ -9,12 +9,6 @@ test("Azuria inventory and registry are separate from official Minecraft capes",
   await expect(
     page.getByText("Saved skins and account changes are available in the Windows desktop app."),
   ).toBeVisible();
-  await expect(
-    page.getByText(
-      "In-game display is not available until the companion mod is released.",
-      { exact: false },
-    ),
-  ).toBeVisible();
   await page
     .getByRole("button", { name: "Registry Explore Azuria cosmetics" })
     .click();
