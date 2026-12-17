@@ -364,7 +364,7 @@ onBeforeUnmount(() => {
             {
               id: 'registry',
               title: 'Registry',
-              detail: 'Explore Azuria cosmetics',
+              detail: 'All Azuria cosmetics',
               icon: Sparkles,
             },
           ]"

@@ -181,7 +181,7 @@ onBeforeUnmount(() => generation++);
     <div>
       <h1>Screenshots</h1>
       <p class="muted">
-        Moments from your worlds, kept in their original instance folders.
+        Moments from your worlds.
       </p>
     </div>
     <button class="button secondary" :disabled="busy" @click="load">
@@ -278,7 +278,7 @@ onBeforeUnmount(() => generation++);
       <img :src="view.image" :alt="view.name" />
       <footer>
         <button class="button secondary" :disabled="actionBusy" @click="save">
-          Export PNG</button
+          Export Image</button
         ><button
           class="button secondary"
           :disabled="actionBusy"
