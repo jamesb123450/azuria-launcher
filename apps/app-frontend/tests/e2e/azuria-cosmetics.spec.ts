@@ -7,7 +7,7 @@ test("Azuria inventory and registry are separate from official Minecraft capes",
     page.getByRole("heading", { name: "Your Azuria capes", exact: true }),
   ).toBeVisible();
   await expect(
-    page.getByText("Open the installed launcher to manage your Azuria capes."),
+    page.getByText("Saved skins and account changes are available in the Windows desktop app."),
   ).toBeVisible();
   await expect(
     page.getByText(

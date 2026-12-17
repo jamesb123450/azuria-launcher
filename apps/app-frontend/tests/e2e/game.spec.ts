@@ -411,7 +411,7 @@ test("screenshots preview and export through native commands", async ({
   await expect(
     page.getByRole("dialog", { name: "Screenshot preview" }),
   ).toBeVisible();
-  await page.getByRole("button", { name: "Export PNG" }).click();
+  await page.getByRole("button", { name: "Export Image" }).click();
   await expect
     .poll(() =>
       page.evaluate(() =>
@@ -934,7 +934,7 @@ test("game monitor separates live logs and screenshots with two ad slots", async
   const preview = page.getByRole("dialog", { name: "Screenshot preview" });
   await expect(preview).toBeVisible();
   await preview
-    .getByRole("button", { name: "Export PNG", exact: true })
+    .getByRole("button", { name: "Export Image", exact: true })
     .click();
   await expect
     .poll(() =>
