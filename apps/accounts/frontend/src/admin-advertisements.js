@@ -53,7 +53,7 @@ export async function advertisementsWorkspace({ client, ui }) {
       paragraph(
         "Manage direct sponsors in the launcher. Choose the exact pages and positions for each campaign.",
       ),
-      button("Create advertisement", () => editor(null), "primary"),
+      button("Create Advertisement", () => editor(null), "primary"),
     );
     if (!ads.length)
       root.append(
