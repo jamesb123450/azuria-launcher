@@ -32,7 +32,7 @@ onMounted(async () => {
           {{ inventory ? "Your Azuria capes" : "Azuria cape collection" }}
         </h2>
         <p>
-          Custom Azuria capes are separate from your official Minecraft capes.
+          Capes are kept separate from your minecraft account.
         </p>
       </div>
       <button
@@ -43,12 +43,8 @@ onMounted(async () => {
         Refresh
       </button>
     </header>
-    <p class="muted">
-      This first release saves your collection and selected cape. In-game
-      display is not available until the companion mod is released.
-    </p>
     <p v-if="!desktop" class="muted">
-      Open the installed launcher to manage your Azuria capes.
+      Cape management is only available on the desktop app.
     </p>
     <div v-else-if="!cosmetics.owner" class="cosmetics-empty">
       <p>Sign in to your Azuria account to claim and manage capes.</p>
@@ -66,15 +62,14 @@ onMounted(async () => {
           >Linked Minecraft UUID:
           <code>{{ cosmetics.snapshot.minecraftUuid }}</code></span
         ><span v-else
-          >Link your Minecraft account to prepare your cape for in-game
-          use.</span
+          >Link your Minecraft account to see your cape ingame.</span
         ><button
           v-if="cosmetics.snapshot?.minecraftUuid"
           class="button"
           :disabled="cosmetics.busy"
           @click="cosmetics.request('unlink')"
         >
-          Unlink Minecraft</button
+          Unlink Account</button
         ><button
           v-else
           class="button"
