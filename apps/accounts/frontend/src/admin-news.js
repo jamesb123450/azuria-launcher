@@ -309,6 +309,10 @@ export async function newsWorkspace({ client, ui }) {
         save("draft"),
       ),
       button(
+        "Delete Story",
+        
+      ),
+      button(
         "Back to stories",
         async () => {
           if (
