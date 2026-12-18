@@ -243,7 +243,7 @@ onBeforeUnmount(() => generation++);
       translate(-50%, -50%)
       translate3d(0, -5px, -13px)
       rotateY(180deg)
-      rotateX(-8deg)
+      rotateX(8deg)
       rotateZ(-1deg);
   }
 
@@ -252,7 +252,7 @@ onBeforeUnmount(() => generation++);
       translate(-50%, -50%)
       translate3d(0, -5px, -13px)
       rotateY(180deg)
-      rotateX(-15deg)
+      rotateX(15deg)
       rotateZ(2deg);
   }
 }
