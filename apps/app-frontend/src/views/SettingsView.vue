@@ -460,7 +460,6 @@ onBeforeUnmount(() => {
     <header class="settings-modal-header">
       <div>
         <h1 id="settings-heading">Settings</h1>
-        <p>Your launcher, your way.</p>
       </div>
       <button
         class="icon-button settings-close"
