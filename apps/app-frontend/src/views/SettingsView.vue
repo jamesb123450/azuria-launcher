@@ -792,10 +792,11 @@ onBeforeUnmount(() => {
         aria-labelledby="settings-discard-title"
         class="settings-discard-card"
       >
-        <h2 id="settings-discard-title">Save your changes?</h2>
+        <h2 id="settings-discard-title">Save your changes?<br></h2>
         <p>
           You have unsaved settings. Save them before closing, or discard your
           edits.
+          
         </p>
         <p v-if="error" class="inline-error" role="alert">{{ error }}</p>
         <div>
