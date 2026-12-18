@@ -24,12 +24,40 @@ defineProps<{ image: string | null; name: string }>();
   place-items: center;
   perspective: 400px;
 }
+
+@keyframes cape-sway {
+  0%, 100% {
+    transform: rotateY(-18deg) rotateX(8deg) rotateZ(2deg);
+  }
+
+  25% {
+    transform: rotateY(-10deg) rotateX(13deg) rotateZ(-2deg);
+  }
+
+  50% {
+    transform: rotateY(4deg) rotateX(7deg) rotateZ(-4deg);
+  }
+
+  75% {
+    transform: rotateY(-12deg) rotateX(3deg) rotateZ(1deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cape-model {
+    animation: none;
+  }
+}
+
 .cape-model {
   position: relative;
   width: 50px;
   height: 80px;
   transform-style: preserve-3d;
-  transform: rotateY(-24deg) rotateX(5deg) rotateZ(4deg);
+  transform-origin: top center;
+
+  animation: cape-sway 3.5s ease-in-out infinite;
+  will-change: transform;
 }
 .cape-face {
   position: absolute;
@@ -64,13 +92,15 @@ defineProps<{ image: string | null; name: string }>();
 .cape-top {
   width: 50px;
   height: 5px;
-  top: 37.5px;
+  top: 0;
   background-position: -5px 0;
-  transform: rotateX(90deg) translateZ(40px);
+  transform: rotateX(90deg) translateZ(2.5px);
 }
 .cape-unavailable {
   color: var(--muted);
   font-size: 11px;
   text-align: center;
 }
+
+
 </style>

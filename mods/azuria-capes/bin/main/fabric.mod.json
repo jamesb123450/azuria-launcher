@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "azuria_capes",
+  "version": "${version}",
+  "name": "Azuria Companion Mod",
+  "description": "Adds Azuria friends, chat and equipped capes to Minecraft Java.",
+  "environment": "client",
+  "entrypoints": { "client": ["org.azuriasmp.capes.AzuriaCapes"] },
+  "mixins": ["azuria-capes.mixins.json"],
+  "custom": { "azuria:bridge": 1 },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  }
+}
