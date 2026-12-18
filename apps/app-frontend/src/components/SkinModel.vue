@@ -222,7 +222,35 @@ onBeforeUnmount(() => generation++);
   image-rendering: pixelated;
   transform: translate(-50%, -50%) translate3d(0, -5px, -13px) rotateY(180deg)
     rotateX(-8deg);
-  backface-visibility: visible;
+
+  animation: skin-cape-sway 3.8s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes skin-cape-sway {
+  0%, 100% {
+    transform:
+      translate(-50%, -50%)
+      translate3d(0, -5px, -13px)
+      rotateY(180deg)
+      rotateX(8deg)
+      rotateZ(-1deg);
+  }
+
+  50% {
+    transform:
+      translate(-50%, -50%)
+      translate3d(0, -5px, -13px)
+      rotateY(180deg)
+      rotateX(15deg)
+      rotateZ(2deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skin-model-cape {
+    animation: none;
+  }
 }
 .skin-face-left,
 .skin-face-right {
